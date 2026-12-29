@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"ScriptSaves",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"ScriptSaves",
+  "parent":{
+    "name":"bases",
+    "path":"folders/bases.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

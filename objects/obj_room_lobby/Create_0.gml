@@ -1,0 +1,1 @@
+obj_log.log("room_lobby", "Started room!")
